@@ -5,23 +5,6 @@ An interactive **Power BI** dashboard that analyses HR data for about 15,000 emp
 **Author:** Momoh Nafisat Oyiza
 **Tool used:** Power BI
 
-![HR Data Analysis dashboard](images/dashboard.png)
-
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Objectives](#objectives)
-- [Dashboard Features](#dashboard-features)
-- [Key Insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Project Files](#project-files)
-- [Tools](#tools)
-- [Author](#author)
-
----
-
 ## Overview
 
 Employees are a company's biggest asset, and losing them is expensive. Workload, pay and career growth all influence whether people stay or leave.
