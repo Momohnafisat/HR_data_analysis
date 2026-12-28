@@ -11,7 +11,7 @@ Employees are a company's biggest asset, and losing them is expensive. Workload,
 
 This project turns HR records into a single dashboard that shows who works where, how much they work, how they are paid, who gets promoted and who leaves. A department filter lets anyone explore each team on its own.
  ## Dashboard Preview
- ![My Dashboard](HR_data_analysis_dashboard.png)
+ ![My Dashboard](HR data analysis dashboard .png)
 ## Objectives
 
 1. **Understand the workforce:** break down headcount, projects and working hours by department and salary band.
